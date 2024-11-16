@@ -11,14 +11,14 @@ Our deliverables include a property management app excluding scheduling of maint
 
 list of deliverables: 
 
-	* Acceptance test 
-* 	Unit test 
-* 	System/Integration test 
-* 	Stress test 
-* 	Performance test 
-* 	Screen prototypes 
-* 	Defect reports and summaries 
-* 	Test logs and reports
+* Acceptance test 
+* Unit test 
+* System/Integration test 
+* Stress test 
+* Performance test 
+* Screen prototypes 
+* Defect reports and summaries 
+* Test logs and reports
 
 
 Timeline:
