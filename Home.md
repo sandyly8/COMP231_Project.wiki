@@ -1,6 +1,6 @@
 Welcome to the COMP231_Project wiki!
 
-**Introduction:**
+# Introduction:
 In this project, we are developing a property management app used by tenants, landlords, and property managers. This app will provide easy way to pay rent, receive notifications of upcoming rent payments, set-up pre-authorized payments, access rent receipt records, and many more useful services for tenant as well as for landlords and property managers. This app will save time for tenants as well as for owners and in addition it reduces manpower for the rental property owners.
 
 **Goal:**
@@ -31,11 +31,11 @@ _list of deliverables:_
 
 **Contacts:**
 
-* Sandy Ly	[sly12@my.centennialcollege.ca](mailto:sly12@my.centennialcollege.ca)
-* Zainab Khan	[zkhan126@my.centennialcollege.ca](mailto:zkhan126@my.centennialcollege.ca)
-* Praveen Tripathi 	[ptripat@my.centennialcollege.ca](mailto:ptripat@my.centennialcollege.ca)
-* Leynielle Bacani	[lbacani2@my.centennialcollege.ca](mailto:lbacani2@my.centennialcollege.ca)
-* Samra Mohamed	[smoha380@my.centennialcollege.ca](mailto:smoha380@my.centennialcollege.ca)
+* Sandy Ly:	[sly12@my.centennialcollege.ca](mailto:sly12@my.centennialcollege.ca)
+* Zainab Khan:	[zkhan126@my.centennialcollege.ca](mailto:zkhan126@my.centennialcollege.ca)
+* Praveen Tripathi: 	[ptripat@my.centennialcollege.ca](mailto:ptripat@my.centennialcollege.ca)
+* Leynielle Bacani:	[lbacani2@my.centennialcollege.ca](mailto:lbacani2@my.centennialcollege.ca)
+* Samra Mohamed:	[smoha380@my.centennialcollege.ca](mailto:smoha380@my.centennialcollege.ca)
 
 
 
