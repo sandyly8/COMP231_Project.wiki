@@ -1,15 +1,15 @@
 Welcome to the COMP231_Project wiki!
 
-# Introduction:
+### Introduction:
 In this project, we are developing a property management app used by tenants, landlords, and property managers. This app will provide easy way to pay rent, receive notifications of upcoming rent payments, set-up pre-authorized payments, access rent receipt records, and many more useful services for tenant as well as for landlords and property managers. This app will save time for tenants as well as for owners and in addition it reduces manpower for the rental property owners.
 
-**Goal:**
+### Goal:
 Our goal is to be the main app people use for managing rental properties. We want to make it easy for tenants to pay rent and for landlords to keep track of their properties and handle issues quickly.
 
-**Deliverables:**
+### Deliverables:
 Our deliverables include a property management app excluding scheduling of maintenance services, lease agreements, and rental advertisements. 
 
-_list of deliverables:_
+**list of deliverables:**
 * Acceptance test 
 * Unit test 
 * System/Integration test 
@@ -20,7 +20,7 @@ _list of deliverables:_
 * Test logs and reports
 
 
-**Timeline:**
+### Timeline:
 * September 2024 - 28th October 2024:      Design & Planning:  Project Proposal
 * September 2024 - 28th October 2024:      Design & Planning:  User Modelling & Stories
 * 28th October 2024 - 17th November 2024:  Iteration 1:        Tenant Screen
@@ -29,8 +29,7 @@ _list of deliverables:_
 * 17th November 2024 - 1st December 2024:  Iteration 2:        Edit Screen
 * 08th December 2024: Software Release Date
 
-**Contacts:**
-
+### Contacts:
 * Sandy Ly:	[sly12@my.centennialcollege.ca](mailto:sly12@my.centennialcollege.ca)
 * Zainab Khan:	[zkhan126@my.centennialcollege.ca](mailto:zkhan126@my.centennialcollege.ca)
 * Praveen Tripathi: 	[ptripat@my.centennialcollege.ca](mailto:ptripat@my.centennialcollege.ca)
