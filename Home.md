@@ -29,7 +29,12 @@ _list of deliverables:_
 * 17th November 2024 - 1st December 2024:  Iteration 2:        Edit Screen
 * 08th December 2024: Software Release Date
 
-
+**Contacts:**
+Praveen Tripathi     [ptripat@my.centennialcollege.ca](mailto:ptripat@my.centennialcollege.ca)
+Samra Mohamed	     [smoha380@my.centennialcollege.ca](mailto:smoha380@my.centennialcollege.ca)
+Sandy Ly	     [sly12@my.centennialcollege.ca](mailto:sly12@my.centennialcollege.ca)
+Leynielle Bacani     [lbacani2@my.centennialcollege.ca](mailto:lbacani2@my.centennialcollege.ca)
+Zainab Khan	     [zkhan126@my.centennialcollege.ca](mailto:zkhan126@my.centennialcollege.ca)
 
 
 
